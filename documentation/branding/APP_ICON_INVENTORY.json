@@ -1,0 +1,43 @@
+{
+  "asset_id": "app-icon",
+  "app": "ResearchFlow",
+  "purpose": "Browser favicon and mobile home-screen shortcut",
+  "source": "public/rf-icon-512.png",
+  "origin": "Existing repository identity; preserved and resized",
+  "approval": "Implementation and publication requested by owner; visual acceptance pending",
+  "access": "public",
+  "consumers": [
+    "index.html",
+    "public/manifest.webmanifest"
+  ],
+  "derivatives": [
+    {
+      "path": "public/assets/branding/app-icon/Icon32-v1.png",
+      "sha256": "99103c731c11354145df059b7231ec76bf5605998da90b92950d08a878f2e788"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon48-v1.png",
+      "sha256": "ec677261917c6af57706f51ee53a78064da1a98c9ee02a1671699525d4782e3a"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon180-v1.png",
+      "sha256": "bd2bcae65d09143775918470b634a1f8fb9adf218a4ebfd826356ab7e5cc2b47"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon192-v1.png",
+      "sha256": "f8005b6a0bd0a492addef6f662600447ba7aa07f6bb460b812700f11c3ebc012"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon512-v1.png",
+      "sha256": "8ece2b13a3270b79dc2dcce0453451358674cdffdb2f2089bbef1238069cdc1c"
+    },
+    {
+      "path": "public/assets/branding/app-icon/IconMaskable512-v1.png",
+      "sha256": "ba13a6438c9d7cf3eb34bc2ea4fba0be47b41b5cfff702874945f05ae3054600"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Favicon-v1.ico",
+      "sha256": "9dcc1edca41b1e832d67b91871c43ba669c72dcf1f9bf3939fce8bf44ecdb11d"
+    }
+  ]
+}
